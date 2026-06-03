@@ -130,9 +130,10 @@ export default function LandingPage() {
       <TestimonialAboutCard
       useInvertedBackground={false}
       tag="Chi Siamo"
-      title="VivodesignCreatività e Strategia al tuo Servizio"
+      title="Vivodesign
+Creatività e strategia al tuo servizio"
       description="Siamo uno studio di design italiano con sede in Emilia-Romagna, specializzato nel creare soluzioni visive su misura per le aziende. Il nostro approccio è basato su professionalità, innovazione e una profonda comprensione delle esigenze dei nostri clienti."
-      subdescription="Collaboriamo strettamente con le aziende per trasformare le loro visioni in realtà tangibili, garantendo un impatto significativo sulla loro immagine e sul loro posizionamento di mercato."
+      subdescription=" "
       icon={Lightbulb}
       imageSrc="http://img.b2bpic.net/free-photo/working-place-businessman_23-2147833278.jpg"
       imageAlt="Modern and clean design studio interior"
@@ -148,13 +149,13 @@ export default function LandingPage() {
       useInvertedBackground={true}
       products={[
         {
-          id: "p1",          name: "Brand Identity Minimal",          price: "Su Richiesta",          imageSrc: "http://img.b2bpic.net/free-photo/desk-flat-lay-with-tablet_52683-86163.jpg",          imageAlt: "Minimalist logo and branding design"},
+          id: "p1",          name: "Brand Identity Minimal",          price: "Su Richiesta",          imageSrc: "https://img.b2bpic.net/premium-psd/sleek-black-brand-identity-stationery-mockup_463257-3126.jpg?id=425086909",          imageAlt: "Minimalist logo and branding design"},
         {
-          id: "p2",          name: "Web Design Moderno",          price: "Su Richiesta",          imageSrc: "http://img.b2bpic.net/free-photo/responsive-design-layout-software-concept_53876-124325.jpg",          imageAlt: "Modern website UI/UX design"},
+          id: "p2",          name: "Web Design Moderno",          price: "Su Richiesta",          imageSrc: "https://img.b2bpic.net/premium-psd/laptop-screen-website-mockup_538060-738.jpg?id=404297737",          imageAlt: "Modern website UI/UX design"},
         {
-          id: "p3",          name: "Packaging Esclusivo",          price: "Su Richiesta",          imageSrc: "http://img.b2bpic.net/free-psd/kombucha-template-design_23-2150946077.jpg",          imageAlt: "Exclusive product packaging design"},
+          id: "p3",          name: "Packaging Esclusivo",          price: "Su Richiesta",          imageSrc: "https://img.b2bpic.net/premium-photo/inclusive-packaging_605905-5425.jpg?id=67823125",          imageAlt: "Exclusive product packaging design"},
         {
-          id: "p4",          name: "Social Media Campaign",          price: "Su Richiesta",          imageSrc: "http://img.b2bpic.net/free-vector/flat-design-cleaning-services-instagram-post_23-2150133995.jpg",          imageAlt: "Social media marketing campaign graphics"},
+          id: "p4",          name: "Social Media Campaign",          price: "Su Richiesta",          imageSrc: "https://img.b2bpic.net/free-psd/world-religion-day-social-media-campaign-posts_23-2152033412.jpg?id=423902698",          imageAlt: "Social media marketing campaign graphics"},
         {
           id: "p5",          name: "Brochure Aziendale",          price: "Su Richiesta",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=ma952u",          imageAlt: "Professional corporate brochure design"},
         {
@@ -194,16 +195,16 @@ export default function LandingPage() {
       testimonials={[
         {
           id: "t1",          name: "Luca Rossi",          role: "CEO",          company: "Innovatech",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/ambitious-smiling-corporate-woman-suit-showing-thumbs-up-recommending-something-good-standing-white-background_176420-50395.jpg",          videoAriaLabel: "Testimonial video from Luca Rossi"},
+          imageSrc: "https://img.b2bpic.net/free-photo/portrait-succesful-senior-entrrepeneur-conference-room_482257-4100.jpg?id=15988980",          videoAriaLabel: "Testimonial video from Luca Rossi"},
         {
           id: "t2",          name: "Giulia Bianchi",          role: "Marketing Director",          company: "Fashionista",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/positive-middle-aged-business-leader-window_1262-5388.jpg",          videoAriaLabel: "Testimonial video from Giulia Bianchi"},
+          imageSrc: "https://img.b2bpic.net/free-photo/medium-shot-smiley-woman-outside_23-2149249223.jpg?id=22380305",          videoAriaLabel: "Testimonial video from Giulia Bianchi"},
         {
           id: "t3",          name: "Marco Verdi",          role: "Brand Manager",          company: "Food&Joy",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/smiling-businesswoman-standing-airport_107420-63594.jpg",          videoAriaLabel: "Testimonial video from Marco Verdi"},
+          imageSrc: "https://img.b2bpic.net/free-photo/portrait-happy-bearded-man-sweater_171337-20065.jpg?id=8197058",          videoAriaLabel: "Testimonial video from Marco Verdi"},
         {
           id: "t4",          name: "Silvia Neri",          role: "Founder",          company: "EcoLuxe",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/two-white-cups-with-inscription_169016-3272.jpg",          videoAriaLabel: "Testimonial video from Silvia Neri"},
+          imageSrc: "https://img.b2bpic.net/free-photo/girl-with-smartphone-sitting-street-cafe_1153-3708.jpg?id=6420773",          videoAriaLabel: "Testimonial video from Silvia Neri"},
         {
           id: "t5",          name: "Andrea Gialli",          role: "Project Lead",          company: "DigitalCraft",          rating: 5,
           imageSrc: "http://img.b2bpic.net/free-photo/dialogue-executives_1098-749.jpg",          videoAriaLabel: "Testimonial video from Andrea Gialli"},
@@ -214,7 +215,7 @@ export default function LandingPage() {
         {
           value: "500+",          label: "Progetti Completati"},
         {
-          value: "10+",          label: "Anni di Esperienza"},
+          value: "8+",          label: "Anni di Esperienza"},
       ]}
       title="Cosa Dicono i Nostri Clienti"
       description="Le storie di successo delle aziende che hanno scelto Vivodesign per elevare la loro immagine e raggiungere nuovi obiettivi."
