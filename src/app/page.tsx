@@ -115,11 +115,11 @@ export default function LandingPage() {
         {
           title: "Graphic Design ",          description: "Realizziamo materiali di comunicazione efficaci, dal design per stampa a quello digitale per ogni piattaforma.",          imageSrc: "http://img.b2bpic.net/free-photo/still-life-graphic-design-studio_23-2151320710.jpg",          imageAlt: "Graphic design elements for print and digital media"},
         {
-          title: "Social Media Design",          description: "Sviluppiamo grafiche accattivanti e coerenti per i tuoi canali social, aumentando l'engagement e la visibilità.",          imageSrc: "http://img.b2bpic.net/free-psd/digital-marketing-agency-corporate-facebook-cover-banner-template_120329-6497.jpg",          imageAlt: "Social media content design with engaging graphics"},
+          title: "Social Media Design",          description: "Sviluppiamo grafiche accattivanti e coerenti per i tuoi canali social, aumentando l'engagement e la visibilità.",          imageSrc: "https://img.b2bpic.net/premium-photo/developer-showcasing-newly-developed-app-smartphone-highlighting-userfriendly-features_1291600-209.jpg?id=250269514",          imageAlt: "Social media content design with engaging graphics"},
         {
-          title: "Materiali Pubblicitari",          description: "Progettiamo campagne pubblicitarie, brochure, flyer e banner che catturano l'attenzione e comunicano il tuo messaggio.",          imageSrc: "http://img.b2bpic.net/free-photo/stationery-colored-papers_1398-104.jpg",          imageAlt: "Advertising materials design with creative layout"},
+          title: "Materiali Pubblicitari",          description: "Progettiamo campagne pubblicitarie, brochure, flyer e banner che catturano l'attenzione e comunicano il tuo messaggio.",          imageSrc: "https://img.b2bpic.net/free-photo/online-news_1098-15419.jpg?id=5401846",          imageAlt: "Advertising materials design with creative layout"},
         {
-          title: "Consulenza Creativa",          description: "Ti guidiamo con strategie e idee innovative per ottimizzare la tua comunicazione visiva e raggiungere i tuoi obiettivi.",          imageSrc: "http://img.b2bpic.net/free-photo/colleagues-looking-tablet-discussing-new-ideas-office_176420-1724.jpg",          imageAlt: "Creative consulting session with clients"},
+          title: "Consulenza Creativa",          description: "Ti guidiamo con strategie e idee innovative per ottimizzare la tua comunicazione visiva e raggiungere i tuoi obiettivi.",          imageSrc: "https://img.b2bpic.net/free-photo/business-people-brainstorming-ideas-plan-work-report-with-data-charts-graphs-analyzing-research-information-create-successful-project-office-partnership-collaboration_482257-47596.jpg?id=30472738",          imageAlt: "Creative consulting session with clients"},
       ]}
       title="I Nostri Servizi"
       description="Offriamo una gamma completa di servizi di design strategici per elevare la tua presenza sul mercato."
@@ -130,7 +130,7 @@ export default function LandingPage() {
       <TestimonialAboutCard
       useInvertedBackground={false}
       tag="Chi Siamo"
-      title="Vivodesign: Creatività e Strategia al tuo Servizio"
+      title="VivodesignCreatività e Strategia al tuo Servizio"
       description="Siamo uno studio di design italiano con sede in Emilia-Romagna, specializzato nel creare soluzioni visive su misura per le aziende. Il nostro approccio è basato su professionalità, innovazione e una profonda comprensione delle esigenze dei nostri clienti."
       subdescription="Collaboriamo strettamente con le aziende per trasformare le loro visioni in realtà tangibili, garantendo un impatto significativo sulla loro immagine e sul loro posizionamento di mercato."
       icon={Lightbulb}
