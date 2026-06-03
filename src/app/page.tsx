@@ -67,14 +67,14 @@ export default function LandingPage() {
         {
           text: "Richiedi un preventivo",          href: "#contact"},
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/desk-workspace-with-various-elements_23-2148043261.jpg"
+      imageSrc="https://img.b2bpic.net/premium-photo/sophisticated-minimalist-graphic-that-combines-elegant-typography-clean-lines-subtle-use-color-create-visually-appealing-timeless-design_1310094-118402.jpg?id=329999876"
       imageAlt="Modern graphic design studio workspace"
       mediaAnimation="slide-up"
       avatars={[
         {
           src: "http://img.b2bpic.net/free-photo/medium-shot-happy-woman-work_23-2149304146.jpg",          alt: "Professionista soddisfatta"},
         {
-          src: "http://img.b2bpic.net/free-photo/smiling-handsome-bearded-african-american-businessman-brown-classic-jacket-isolated-dark-background_613910-6626.jpg",          alt: "Cliente entusiasta"},
+          src: "https://img.b2bpic.net/free-photo/business-coworkers-shaking-hands-meeting-office-focus-is-businessman_637285-7009.jpg?id=26390769",          alt: "Cliente entusiasta"},
         {
           src: "http://img.b2bpic.net/free-photo/handsome-business-man-wearing-suit-looking-camera-smiling-broadly-with-happy-face-standing-white-background_141793-54115.jpg",          alt: "Partner strategico"},
         {
@@ -111,9 +111,9 @@ export default function LandingPage() {
       useInvertedBackground={true}
       features={[
         {
-          title: "Branding e Identità Visiva",          description: "Creiamo loghi, palette colori e linee guida complete per una brand identity coerente e memorabile.",          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-measuring-tools-desk_23-2150440907.jpg",          imageAlt: "Branding identity concept with minimalist logo"},
+          title: "Branding e Identità Visiva",          description: "Creiamo loghi, palette colori e linee guida complete per una brand identity coerente e memorabile.",          imageSrc: "https://img.b2bpic.net/free-vector/flat-design-business-card-template_52683-113547.jpg?id=42090991",          imageAlt: "Branding identity concept with minimalist logo"},
         {
-          title: "Graphic Design (Stampa e Digitale)",          description: "Realizziamo materiali di comunicazione efficaci, dal design per stampa a quello digitale per ogni piattaforma.",          imageSrc: "http://img.b2bpic.net/free-photo/still-life-graphic-design-studio_23-2151320710.jpg",          imageAlt: "Graphic design elements for print and digital media"},
+          title: "Graphic Design ",          description: "Realizziamo materiali di comunicazione efficaci, dal design per stampa a quello digitale per ogni piattaforma.",          imageSrc: "http://img.b2bpic.net/free-photo/still-life-graphic-design-studio_23-2151320710.jpg",          imageAlt: "Graphic design elements for print and digital media"},
         {
           title: "Social Media Design",          description: "Sviluppiamo grafiche accattivanti e coerenti per i tuoi canali social, aumentando l'engagement e la visibilità.",          imageSrc: "http://img.b2bpic.net/free-psd/digital-marketing-agency-corporate-facebook-cover-banner-template_120329-6497.jpg",          imageAlt: "Social media content design with engaging graphics"},
         {
