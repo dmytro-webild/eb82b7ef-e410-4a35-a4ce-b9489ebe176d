@@ -113,7 +113,7 @@ export default function LandingPage() {
         {
           title: "Branding e Identità Visiva",          description: "Creiamo loghi, palette colori e linee guida complete per una brand identity coerente e memorabile.",          imageSrc: "https://img.b2bpic.net/free-vector/flat-design-business-card-template_52683-113547.jpg?id=42090991",          imageAlt: "Branding identity concept with minimalist logo"},
         {
-          title: "Graphic Design ",          description: "Realizziamo materiali di comunicazione efficaci, dal design per stampa a quello digitale per ogni piattaforma.",          imageSrc: "http://img.b2bpic.net/free-photo/still-life-graphic-design-studio_23-2151320710.jpg",          imageAlt: "Graphic design elements for print and digital media"},
+          title: "Graphic Design ",          description: "Realizziamo materiali di comunicazione efficaci, dal design per stampa a quello digitale per ogni piattaforma.",          imageSrc: "https://img.b2bpic.net/premium-photo/creative-business-people-hands-color-palette-meeting-planning-brainstorming-design-strategy-office-hand-group-interior-designers-teamwork-project-plan-swatches-startup_590464-157779.jpg?id=43151739",          imageAlt: "Graphic design elements for print and digital media"},
         {
           title: "Social Media Design",          description: "Sviluppiamo grafiche accattivanti e coerenti per i tuoi canali social, aumentando l'engagement e la visibilità.",          imageSrc: "https://img.b2bpic.net/premium-photo/developer-showcasing-newly-developed-app-smartphone-highlighting-userfriendly-features_1291600-209.jpg?id=250269514",          imageAlt: "Social media content design with engaging graphics"},
         {
@@ -135,7 +135,7 @@ Creatività e strategia al tuo servizio"
       description="Siamo uno studio di design italiano con sede in Emilia-Romagna, specializzato nel creare soluzioni visive su misura per le aziende. Il nostro approccio è basato su professionalità, innovazione e una profonda comprensione delle esigenze dei nostri clienti."
       subdescription=" "
       icon={Lightbulb}
-      imageSrc="http://img.b2bpic.net/free-photo/working-place-businessman_23-2147833278.jpg"
+      imageSrc="https://img.b2bpic.net/free-photo/robot-hand-holding-lemon-bulb_53876-88558.jpg?id=4100610"
       imageAlt="Modern and clean design studio interior"
       mediaAnimation="opacity"
     />
